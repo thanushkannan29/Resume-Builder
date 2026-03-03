@@ -1,0 +1,49 @@
+body.dark-mode {
+  background-color: #121212 !important;
+  color: white !important;
+}
+
+.dark-mode .card {
+  background-color: #1e1e1e;
+  color: white;
+}
+
+.badge-skill {
+  margin: 4px;
+}
+
+.section-title {
+  border-bottom: 2px solid #0d6efd;
+  margin-top: 20px;
+  padding-bottom: 4px;
+  font-weight: 600;
+}
+
+@media print {
+  body * {
+    visibility: hidden;
+  }
+
+  #resumePreview, #resumePreview * {
+    visibility: visible;
+  }
+
+  #resumePreview {
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 100%;
+  }
+
+  button, input, textarea {
+    display: none !important;
+  }
+
+  .card {
+    box-shadow: none !important;
+  }
+
+  .section-title {
+    page-break-after: avoid;
+  }
+}
